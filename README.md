@@ -76,17 +76,30 @@ Then open the address printed in the terminal.
 
 ## Controls
 
+### Opening cutscene
+
+- Click, `Space`, `Enter` or `E`: advance dialogue
+- `Esc` or the Skip button: skip to the run
+
+Write the cutscene dialogue in `dialogue.js`.
+
 ### Obstacle run
 
 - `A` / `D` or Left / Right arrows: steer
 - `Space`: jump
+- `V`: switch between third-person and first-person view (remembered between visits)
+- `B`: turn motion blur on or off (remembered between visits)
+- `M`: mute or unmute sound effects
 - `Esc`: pause
+
+Chain embers and close calls (passing a hazard narrowly without touching it) within 3 seconds of each other to build a streak, which multiplies ember and close-call points up to ×5. Dying resets the streak.
 
 ### Ash Warden fight
 
 - `W`, `A`, `S`, `D`: move
 - `J` or left mouse button: attack
 - `K`, `Shift`, or right mouse button: dodge
+- `R` or `F`: drink a potion (heals 2 hearts; extra becomes yellow overheal, up to 2)
 - `E`: collect the sword
 - `Esc`: pause
 
